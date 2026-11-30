@@ -21,7 +21,7 @@ Both versions include the **free Community edition** and a **free trial of Pro f
 Linux downloads require an x86-64 PC; Linux ARM64 is not supported:
 
 - [DEB for Ubuntu 24.04/26.04](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/visodyne-battery-monitor_1.28_amd64.deb) or [RPM for Fedora 45 / Enterprise Linux 10](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/visodyne-battery-monitor-1.28.x86_64.rpm). Enterprise Linux 10 requires EPEL.
-- [Native tar.gz](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-linux_amd64.tar.gz), [AppImage](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.AppImage), or [local Flatpak bundle](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.flatpak). The local Flatpak bundle has no automatic update remote.
+- [Native tar.gz](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-linux_amd64.tar.gz), [AppImage](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.AppImage), or [Flatpak bundle](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.flatpak). For Flatpak updates, install from the signed repository instead: `flatpak install --user https://packages.visodyne.com/flatpak/com.visodyne.BatteryMonitor.flatpakref` (add `--reinstall` to move an existing bundle install).
 
 ## Wireless Battery Monitoring Features
 
