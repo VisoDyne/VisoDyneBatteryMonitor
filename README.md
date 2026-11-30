@@ -1,6 +1,6 @@
-# VisoDyne Battery Monitor for Windows 11 & Windows 10
+# VisoDyne Battery Monitor for Windows and Linux
 
-**Check Bluetooth and 2.4 GHz wireless device battery levels from your Windows system tray.** [VisoDyne Battery Monitor for Windows](https://visodyne.com/en/battery-monitor) tracks supported AirPods, earbuds, headphones, gaming headsets, wireless mice, keyboards, and game controllers, with low-battery alerts so you know when to recharge.
+**Check Bluetooth and 2.4 GHz wireless device battery levels from your system tray.** [VisoDyne Battery Monitor](https://visodyne.com/en/battery-monitor) tracks supported AirPods, earbuds, headphones, gaming headsets, wireless mice, keyboards, and game controllers, with low-battery alerts so you know when to recharge.
 
 [Get it from the Microsoft Store](https://apps.microsoft.com/detail/xpfpjch810mwl0) | [Download classic Windows setup](https://download.visodyne.com/v1/batterymonitor/setup) | [Supported devices](https://visodyne.com/en/battery-monitor/supported-devices) | [Official product page](https://visodyne.com/en/battery-monitor)
 
@@ -9,14 +9,19 @@
   <img src="assets/screenshots/application-dark.png" alt="VisoDyne Battery Monitor device overview in dark theme" width="360">
 </p>
 
-## Download VisoDyne Battery Monitor for Windows
+## Download VisoDyne Battery Monitor
 
-Choose either installation option for Windows 10 or Windows 11:
+Windows 10 and 11:
 
 - **[Microsoft Store](https://apps.microsoft.com/detail/xpfpjch810mwl0)** - install VisoDyne Battery Monitor from its Windows Store listing.
-- **[Classic setup installer](https://download.visodyne.com/v1/batterymonitor/setup)** - download the Windows installer directly from VisoDyne.
+- **Classic setup:** [x64](https://download.visodyne.com/v1/batterymonitor/setup) or [ARM64](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/Setup/VisoDyneBatteryMonitorSetup-1.1-arm64.exe).
 
 Both versions include the **free Community edition** and a **free trial of Pro features**. The same VisoDyne Pro license key works with both versions.
+
+Linux downloads require an x86-64 PC; Linux ARM64 is not supported:
+
+- [DEB for Ubuntu 24.04/26.04](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/visodyne-battery-monitor_1.28_amd64.deb) or [RPM for Fedora 45 / Enterprise Linux 10](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/visodyne-battery-monitor-1.28.x86_64.rpm). Enterprise Linux 10 requires EPEL.
+- [Native tar.gz](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-linux_amd64.tar.gz), [AppImage](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.AppImage), or [local Flatpak bundle](https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.flatpak). The local Flatpak bundle has no automatic update remote.
 
 ## Wireless Battery Monitoring Features
 
