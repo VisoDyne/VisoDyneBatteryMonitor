@@ -1,0 +1,8 @@
+﻿[
+    {
+        "product":  "VisoDyneBatteryMonitor",
+        "version":  "1.28",
+        "installer_url":  "https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-x86_64.AppImage",
+        "installer_checksum":  "sha256:25d66a480c565f5027506d298c64d253e3c57e184adf6af28d1bddec56acd338"
+    }
+]

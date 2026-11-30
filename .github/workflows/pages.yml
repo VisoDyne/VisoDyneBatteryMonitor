@@ -57,12 +57,23 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --pattern "$stub_name" \
             --dir _site/downloads
-          gh release download Release \
-            --repo "$GITHUB_REPOSITORY" \
-            --pattern "$installer_name" \
-            --pattern "$archive_name" \
-            --pattern "$store_name" \
-            --dir _site/downloads/windows
+          download_asset() {
+            local url="$1" prefix="https://github.com/$GITHUB_REPOSITORY/releases/download/" tag
+            if [[ "$url" != "$prefix"* ]]; then
+              echo "Unexpected release asset URL: $url" >&2
+              exit 1
+            fi
+            tag="${url#"$prefix"}"
+            tag="${tag%%/*}"
+            [[ -n "$tag" && "$url" == "$prefix$tag/"* ]] || { echo "Missing release tag: $url" >&2; exit 1; }
+            gh release download "$tag" \
+              --repo "$GITHUB_REPOSITORY" \
+              --pattern "${url##*/}" \
+              --dir _site/downloads/windows
+          }
+          for url in "$installer_url" "$archive_url" "$store_url"; do
+            download_asset "$url"
+          done
 
           check_hash() {
             local file="$1"
@@ -81,6 +92,21 @@ jobs:
           check_hash "_site/downloads/windows/$archive_name" "$archive_hash"
           check_hash "_site/downloads/windows/$store_name" "$store_hash"
           printf '%s  %s\n' "$stub_hash" "$stub_name" > "_site/downloads/$stub_name.sha256"
+
+          for kind in installer store_installer archive; do
+            metadata='pages/windows-arm64.json'
+            if [[ "$kind" == installer ]]; then
+              metadata='v3/windows_arm64/stable.json'
+              url="$(jq -er '.[0].installer_url' "$metadata")"
+              hash="$(jq -er '.[0].installer_checksum' "$metadata")"
+            else
+              url="$(jq -er ".${kind}_url" "$metadata")"
+              hash="$(jq -er ".${kind}_checksum" "$metadata")"
+            fi
+            name="${url##*/}"
+            download_asset "$url"
+            check_hash "_site/downloads/windows/$name" "$hash"
+          done
 
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
