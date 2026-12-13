@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.28",
-    "store_installer_url":  "https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-windows_amd64-store-setup.exe",
-    "store_installer_checksum":  "sha256:7471f4a5dc85309fef83ff68af9a6ed82e3bc47fe475a669e7c85beb08de9e78"
+    "version":  "1.29",
+    "store_installer_url":  "https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.29/VisoDyneBatteryMonitor-1.29-windows_amd64-store-setup.exe",
+    "store_installer_checksum":  "sha256:28f8eb9c04eb7ff434f733ece90c040a2943731596f6777d87d850a01b095b32"
 }

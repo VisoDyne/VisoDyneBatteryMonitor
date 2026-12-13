@@ -2,7 +2,7 @@
     {
         "product":  "VisoDyneBatteryMonitor",
         "version":  "Auto-update broken. Re-download from VisoDyne.com.",
-        "download_url":  "https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.28/VisoDyneBatteryMonitor-1.28-windows_amd64-setup.exe",
-        "checksum":  "sha256:60e859c0ee175294fbc593d176ce649f8681e8933890615170ceb5d2cdb3af20"
+        "download_url":  "https://github.com/VisoDyne/VisoDyneBatteryMonitor/releases/download/v1.29/VisoDyneBatteryMonitor-1.29-windows_amd64-setup.exe",
+        "checksum":  "sha256:ff924b919d71e589578f2009feaf11e1bc4237074516f61016494c22f259c147"
     }
 ]
